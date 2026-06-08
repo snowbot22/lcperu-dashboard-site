@@ -1,0 +1,18 @@
+{
+  "company": "LCPERU",
+  "district_slug": "distrito-general",
+  "display_name": "Distrito General",
+  "total_locations": 3,
+  "total_pizzas": 86,
+  "average_score": 71.0,
+  "pass_count": 29,
+  "fail_count": 57,
+  "burbuja_count": 35,
+  "bordes_count": 26,
+  "pizza_type_counts": {
+    "peperonni": 31,
+    "queso": 0,
+    "especiales": 55,
+    "desconocido": 0
+  }
+}

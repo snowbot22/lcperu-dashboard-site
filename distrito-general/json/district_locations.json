@@ -1,0 +1,97 @@
+{
+  "locations": [
+    {
+      "location": "Ayacucho",
+      "location_slug": "ayacucho",
+      "relative_url": "./ayacucho/",
+      "average_score": 79.5,
+      "total_pizzas": 2,
+      "pass_count": 1,
+      "fail_count": 1,
+      "burbuja_count": 1,
+      "bordes_count": 0,
+      "pizza_type_counts": {
+        "peperonni": 0,
+        "queso": 0,
+        "especiales": 2,
+        "desconocido": 0
+      },
+      "best_item": {
+        "score": 100,
+        "veredicto": "PASS",
+        "tipo_pizza": "especiales",
+        "tipo_pizza_confidence": 0.689,
+        "crop_image": "./ayacucho/crops/LCPERU - Ayacucho_img_0013_crop_01.jpg"
+      },
+      "worst_item": {
+        "score": 59,
+        "veredicto": "FAIL",
+        "tipo_pizza": "especiales",
+        "tipo_pizza_confidence": 0.652,
+        "crop_image": "./ayacucho/crops/LCPERU - Ayacucho_img_0006_crop_01.jpg"
+      }
+    },
+    {
+      "location": "Miraflores",
+      "location_slug": "miraflores",
+      "relative_url": "./miraflores/",
+      "average_score": 69.51,
+      "total_pizzas": 69,
+      "pass_count": 24,
+      "fail_count": 45,
+      "burbuja_count": 31,
+      "bordes_count": 18,
+      "pizza_type_counts": {
+        "peperonni": 20,
+        "queso": 0,
+        "especiales": 49,
+        "desconocido": 0
+      },
+      "best_item": {
+        "score": 100,
+        "veredicto": "PASS",
+        "tipo_pizza": "especiales",
+        "tipo_pizza_confidence": 0.5073,
+        "crop_image": "./miraflores/crops/LCPERU - Miraflores_img_0053_crop_01.jpg"
+      },
+      "worst_item": {
+        "score": 15,
+        "veredicto": "FAIL",
+        "tipo_pizza": "peperonni",
+        "tipo_pizza_confidence": 0.5947,
+        "crop_image": "./miraflores/crops/LCPERU - Miraflores_img_0007_crop_02.jpg"
+      }
+    },
+    {
+      "location": "Misti",
+      "location_slug": "misti",
+      "relative_url": "./misti/",
+      "average_score": 64.0,
+      "total_pizzas": 15,
+      "pass_count": 4,
+      "fail_count": 11,
+      "burbuja_count": 3,
+      "bordes_count": 8,
+      "pizza_type_counts": {
+        "peperonni": 11,
+        "queso": 0,
+        "especiales": 4,
+        "desconocido": 0
+      },
+      "best_item": {
+        "score": 100,
+        "veredicto": "PASS",
+        "tipo_pizza": "especiales",
+        "tipo_pizza_confidence": 0.6375,
+        "crop_image": "./misti/crops/LCPERU - Misti_img_0008_crop_01.jpg"
+      },
+      "worst_item": {
+        "score": 20,
+        "veredicto": "FAIL",
+        "tipo_pizza": "peperonni",
+        "tipo_pizza_confidence": 0.5204,
+        "crop_image": "./misti/crops/LCPERU - Misti_img_0009_crop_01.jpg"
+      }
+    }
+  ]
+}

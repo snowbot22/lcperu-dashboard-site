@@ -1,0 +1,42 @@
+{
+  "csv_name": "LCPERU - Ayacucho.csv",
+  "total_source_images": 2,
+  "total_pizzas_detected": 2,
+  "average_score": 79.5,
+  "pizza_type_counts": {
+    "peperonni": 0,
+    "queso": 0,
+    "especiales": 2,
+    "desconocido": 0
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "crop_image": "crops/LCPERU - Ayacucho_img_0013_crop_01.jpg",
+      "score": 100,
+      "veredicto": "PASS",
+      "burbuja": "no",
+      "bordes_sucios": "si",
+      "horneado": "no_aplica",
+      "distribucion": "no_aplica",
+      "fecha": "2026-05-04",
+      "locacion": "Ayacucho",
+      "tipo_pizza": "especiales",
+      "tipo_pizza_confidence": 0.689
+    },
+    {
+      "rank": 2,
+      "crop_image": "crops/LCPERU - Ayacucho_img_0006_crop_01.jpg",
+      "score": 59,
+      "veredicto": "FAIL",
+      "burbuja": "si",
+      "bordes_sucios": "si",
+      "horneado": "no_aplica",
+      "distribucion": "no_aplica",
+      "fecha": "2026-05-03",
+      "locacion": "Ayacucho",
+      "tipo_pizza": "especiales",
+      "tipo_pizza_confidence": 0.652
+    }
+  ]
+}
